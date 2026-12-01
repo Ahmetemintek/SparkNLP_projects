@@ -1,8 +1,8 @@
 # Natural Language Processing (NLP) Projects Showcase
 
-This repository showcases fundamental **Natural Language Processing (NLP)** projects implemented using **PySpark** and **SparkNLP**. 
+This repository showcases fundamental **Natural Language Processing (NLP)** projects implemented using **PySpark** and **SparkNLP**. The projects serve as a starting point for anyone looking to learn about NLP and understand the basic functionalities of PySpark and SparkNLP.
 
-The goal of this repository is to provide simple examples that cover essential NLP concepts and their implementation with PySpark and SparkNLP. The projects included serve as a starting point for anyone looking to learn about NLP and understand the basic functionalities of PySpark and SparkNLP.
+The goal of this repository is to provide simple examples that cover essential NLP concepts and their implementation with PySpark and SparkNLP. 
 
 ## Repository Structure
 - Each folder corresponds to a different NLP task or technique.
